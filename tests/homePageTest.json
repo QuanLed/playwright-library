@@ -1,0 +1,14 @@
+{
+  "dev": {
+    "baseURL": "https://e-commerce-dev.betterbytesvn.com/",
+    "titlePage": "E-commerce site for automation testing – E-commerce site for automation testing",
+    "heading": "E-commerce site for automation testing",
+    "numberOfProduct": 9
+  },
+  "prod": {
+    "baseURL": "https://e-commerce.betterbytesvn.com/",
+    "titlePage": "Automation test site – Automation test site",
+    "heading": "Automation test site",
+    "numberOfProduct": 9
+  }
+}
